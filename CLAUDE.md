@@ -17,7 +17,7 @@
 | `GITHUB_TOKEN` | Yes | GitHub personal access token with repo scope |
 | `GITHUB_REPO` | Yes | Target repository in `owner/repo` format |
 
-## Running Tests
+## Running tests
 
 ```bash
 PYTHONPATH=. pytest tests/ -v
@@ -25,7 +25,7 @@ PYTHONPATH=. pytest tests/ -v
 
 All tests use mocked GitHub API responses. No token or network access needed.
 
-## CLI Usage
+## CLI usage
 
 ```bash
 # Sync a frozen WDD to GitHub Issues
@@ -38,7 +38,7 @@ python -m src verify '{"WDD-XXX-001": 42, "WDD-XXX-002": 43}'
 python -m src health
 ```
 
-## Project Structure
+## Project structure
 
 ```
 src/
@@ -54,6 +54,6 @@ tests/
   test_adapter.py # Adapter tests (mocked API)
 ```
 
-## Commit Message Style
+## Commit message style
 
 Follow conventional commits: `feat: <description>`, `fix: <description>`, `test: <description>`

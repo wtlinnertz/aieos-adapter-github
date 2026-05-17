@@ -2,7 +2,7 @@
 
 AIEOS adapter that syncs frozen WDD work items to GitHub Issues.
 
-## Quick Start
+## Quick start
 
 ```bash
 export GITHUB_TOKEN="ghp_your_token_here"
@@ -12,7 +12,7 @@ export GITHUB_REPO="owner/repo"
 python -m src push path/to/12-wdd.md
 ```
 
-## CLI Commands
+## CLI commands
 
 | Command | Description |
 |---------|-------------|
@@ -20,7 +20,7 @@ python -m src push path/to/12-wdd.md
 | `python -m src verify '<json>'` | Verify synced issues exist |
 | `python -m src health` | Check GitHub API connectivity |
 
-## Field Mapping
+## Field mapping
 
 | WDD Field | GitHub Issue Field |
 |-----------|--------------------|
@@ -32,15 +32,15 @@ python -m src push path/to/12-wdd.md
 | Complexity | Label: `size:S`, `size:M`, `size:L`, `size:XL` |
 | Work Group | Milestone |
 
-## Adapter Conformance
+## Adapter conformance
 
 Implements the AIEOS adapter-conformance-spec interface:
 
-- **push** — Parse frozen WDD, create/update GitHub Issues (idempotent)
-- **verify** — Confirm each synced issue still exists
-- **health** — Check GitHub API connectivity (`ok` / `degraded` / `down`)
+- push: Parse frozen WDD, create/update GitHub Issues (idempotent)
+- verify: Confirm each synced issue still exists
+- health: Check GitHub API connectivity (`ok` / `degraded` / `down`)
 
-## Running Tests
+## Running tests
 
 ```bash
 pip install -r requirements.txt
